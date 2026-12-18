@@ -11,11 +11,6 @@ Derived from e1pupper's Runpod worker implementation https://github.com/e1pupper
 1) Clone this repo
 2) Cache the base model
 
-## Documentation
-
-- [Deployment and checkpoint cache](docs/deployment.md)
-- [Private model outputs](docs/private-outputs.md)
-
 ## Inputs
 
 Raster files inside `zip_url` must end with `.jpg`, `.jpeg`, `.png`, `.webp`, `.gif`, `.bmp`, `.tif`, or `.tiff` (case insensitive). Caption sidecars use `.txt` with the same basename as their image.
